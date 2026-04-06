@@ -1,0 +1,4 @@
+patchright
+pandas
+openpyxl
+seleniumbase
